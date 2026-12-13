@@ -1,0 +1,253 @@
+[gd_scene format=3 uid="uid://c8ejsxnykmenc"]
+
+[ext_resource type="FontFile" uid="uid://cx0cn6jcnfes6" path="res://assests/Font try.png" id="1_6cx57"]
+[ext_resource type="Script" uid="uid://drwygms8547uw" path="res://Scripts/result.gd" id="2_2hjy7"]
+[ext_resource type="Script" uid="uid://c15di12g12vcr" path="res://Scripts/basic.gd" id="3_kdc6i"]
+[ext_resource type="Script" uid="uid://cpgv7116p41vy" path="res://Scripts/result last.gd" id="4_mql6g"]
+[ext_resource type="Script" uid="uid://b2w16gp82mimp" path="res://Scripts/base.gd" id="5_mi0np"]
+
+[node name="00" type="Node2D" unique_id=965026826]
+
+[node name="row1" type="Node2D" parent="." unique_id=1444734421]
+position = Vector2(80, 120)
+
+[node name="result" type="LineEdit" parent="row1" unique_id=326661028 node_paths=PackedStringArray("base_edit", "input_1", "input_2", "result", "opp") groups=["Results"]]
+offset_left = 645.0
+offset_right = 901.0
+offset_bottom = 100.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_6cx57")
+theme_override_font_sizes/font_size = 60
+editable = false
+expand_to_text_length = true
+script = ExtResource("2_2hjy7")
+base_edit = NodePath("../../Base_edit")
+input_1 = NodePath("../LineEdit")
+input_2 = NodePath("../LineEdit2")
+result = NodePath("../../result")
+opp = NodePath("../Opp")
+metadata/_edit_use_anchors_ = true
+
+[node name="Equal" type="Label" parent="row1" unique_id=860745960]
+offset_left = 584.0
+offset_top = 20.0
+offset_right = 648.0
+offset_bottom = 84.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_6cx57")
+theme_override_font_sizes/font_size = 64
+text = "="
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="LineEdit2" type="LineEdit" parent="row1" unique_id=1819784975 node_paths=PackedStringArray("base_edit", "result") groups=["Base", "Editable"]]
+offset_left = 328.0
+offset_right = 584.0
+offset_bottom = 100.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_6cx57")
+theme_override_font_sizes/font_size = 60
+expand_to_text_length = true
+script = ExtResource("3_kdc6i")
+base_edit = NodePath("../../Base_edit")
+result = NodePath("../result")
+metadata/_edit_use_anchors_ = true
+
+[node name="Opp" type="LineEdit" parent="row1" unique_id=333048272 groups=["Editable"]]
+offset_left = 255.0
+offset_top = 10.0
+offset_right = 328.0
+offset_bottom = 90.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_constants/minimum_character_width = 1
+theme_override_fonts/font = ExtResource("1_6cx57")
+theme_override_font_sizes/font_size = 64
+alignment = 3
+max_length = 1
+expand_to_text_length = true
+metadata/_edit_use_anchors_ = true
+
+[node name="LineEdit" type="LineEdit" parent="row1" unique_id=1677937136 node_paths=PackedStringArray("base_edit", "result") groups=["Base", "Editable"]]
+offset_left = -1.0
+offset_right = 255.0
+offset_bottom = 100.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_6cx57")
+theme_override_font_sizes/font_size = 60
+expand_to_text_length = true
+script = ExtResource("3_kdc6i")
+base_edit = NodePath("../../Base_edit")
+result = NodePath("../result")
+metadata/_edit_use_anchors_ = true
+
+[node name="Opp" type="LineEdit" parent="." unique_id=1961523002 groups=["Editable"]]
+offset_left = 811.0
+offset_top = 220.0
+offset_right = 884.0
+offset_bottom = 300.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_constants/minimum_character_width = 1
+theme_override_fonts/font = ExtResource("1_6cx57")
+theme_override_font_sizes/font_size = 64
+text = "*"
+alignment = 3
+max_length = 1
+expand_to_text_length = true
+metadata/_edit_use_anchors_ = true
+
+[node name="row2" type="Node2D" parent="." unique_id=1444570409]
+position = Vector2(80, 300)
+
+[node name="result" type="LineEdit" parent="row2" unique_id=14420700 node_paths=PackedStringArray("base_edit", "input_1", "input_2", "result", "opp") groups=["Results"]]
+offset_left = 644.0
+offset_right = 900.0
+offset_bottom = 100.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_6cx57")
+theme_override_font_sizes/font_size = 60
+editable = false
+expand_to_text_length = true
+script = ExtResource("2_2hjy7")
+base_edit = NodePath("../../Base_edit")
+input_1 = NodePath("../LineEdit")
+input_2 = NodePath("../LineEdit2")
+result = NodePath("../../result")
+opp = NodePath("../Opp")
+metadata/_edit_use_anchors_ = true
+
+[node name="Equal" type="Label" parent="row2" unique_id=1609734890]
+offset_left = 584.0
+offset_top = 20.0
+offset_right = 648.0
+offset_bottom = 84.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_6cx57")
+theme_override_font_sizes/font_size = 64
+text = "="
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="LineEdit2" type="LineEdit" parent="row2" unique_id=773936972 node_paths=PackedStringArray("base_edit", "result") groups=["Base", "Editable"]]
+offset_left = 328.0
+offset_right = 584.0
+offset_bottom = 100.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_6cx57")
+theme_override_font_sizes/font_size = 60
+expand_to_text_length = true
+script = ExtResource("3_kdc6i")
+base_edit = NodePath("../../Base_edit")
+result = NodePath("../result")
+metadata/_edit_use_anchors_ = true
+
+[node name="Opp" type="LineEdit" parent="row2" unique_id=1848033239 groups=["Editable"]]
+offset_left = 255.0
+offset_top = 10.0
+offset_right = 328.0
+offset_bottom = 90.0
+theme_override_colors/font_color = Color(0.88, 0, 0, 1)
+theme_override_constants/minimum_character_width = 1
+theme_override_fonts/font = ExtResource("1_6cx57")
+theme_override_font_sizes/font_size = 64
+alignment = 3
+max_length = 1
+expand_to_text_length = true
+metadata/_edit_use_anchors_ = true
+
+[node name="LineEdit" type="LineEdit" parent="row2" unique_id=1280677197 node_paths=PackedStringArray("base_edit", "result") groups=["Base", "Editable"]]
+offset_left = -1.0
+offset_right = 255.0
+offset_bottom = 100.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_6cx57")
+theme_override_font_sizes/font_size = 60
+expand_to_text_length = true
+script = ExtResource("3_kdc6i")
+base_edit = NodePath("../../Base_edit")
+result = NodePath("../result")
+metadata/_edit_use_anchors_ = true
+
+[node name="Equal" type="Label" parent="." unique_id=224244460]
+offset_left = 820.0
+offset_top = 400.0
+offset_right = 884.0
+offset_bottom = 464.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_6cx57")
+theme_override_font_sizes/font_size = 64
+text = "="
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="result" type="LineEdit" parent="." unique_id=972230873 node_paths=PackedStringArray("base_edit", "input_1", "input_2", "opp") groups=["Results"]]
+offset_left = 724.0
+offset_top = 464.0
+offset_right = 980.0
+offset_bottom = 564.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_6cx57")
+theme_override_font_sizes/font_size = 60
+editable = false
+expand_to_text_length = true
+script = ExtResource("4_mql6g")
+base_edit = NodePath("../Base_edit")
+input_1 = NodePath("../row1/result")
+input_2 = NodePath("../row2/result")
+opp = NodePath("../Opp")
+metadata/_edit_use_anchors_ = true
+
+[node name="Base_edit" type="LineEdit" parent="." unique_id=1249861618]
+offset_left = 260.0
+offset_top = 440.0
+offset_right = 388.0
+offset_bottom = 536.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_constants/minimum_character_width = 2
+theme_override_fonts/font = ExtResource("1_6cx57")
+theme_override_font_sizes/font_size = 60
+text = "10"
+max_length = 2
+expand_to_text_length = true
+script = ExtResource("5_mi0np")
+metadata/_edit_use_anchors_ = true
+
+[node name="nums_left" type="Label" parent="Base_edit" unique_id=1017163608]
+layout_mode = 0
+offset_left = 731.0
+offset_top = -380.0
+offset_right = 876.0
+offset_bottom = -338.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "nums left:"
+metadata/_edit_use_anchors_ = true
+
+[node name="bases_" type="Label" parent="Base_edit" unique_id=766223314]
+layout_mode = 0
+offset_left = -180.0
+offset_top = 96.0
+offset_right = 13.0
+offset_bottom = 138.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "base options:"
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="." unique_id=1698979690]
+offset_left = 80.0
+offset_top = 440.0
+offset_right = 316.0
+offset_bottom = 536.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 60
+text = "base:"
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[connection signal="text_changed" from="row1/result" to="result" method="_on_result_text_changed"]
+[connection signal="text_submitted" from="row1/Opp" to="row1/LineEdit" method="_on_text_submitted"]
+[connection signal="text_submitted" from="Opp" to="row2/LineEdit" method="_on_text_submitted"]
+[connection signal="text_changed" from="row2/result" to="result" method="_on_result_text_changed"]
+[connection signal="text_submitted" from="row2/Opp" to="row2/LineEdit" method="_on_text_submitted"]
+[connection signal="text_changed" from="result" to="result" method="_on_text_changed"]
+[connection signal="text_submitted" from="Base_edit" to="Base_edit" method="_on_text_submitted"]

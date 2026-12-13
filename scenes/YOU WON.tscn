@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://yvffdx576yvs"]
+
+[node name="YouWon" type="Label" unique_id=1323086425]
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 80
+text = "YOU WON"

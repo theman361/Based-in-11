@@ -1,0 +1,305 @@
+[gd_scene format=3 uid="uid://bsvwdy7hvmlxu"]
+
+[ext_resource type="Texture2D" uid="uid://bs6arb1shmcy8" path="res://assests/locked level.png" id="1_1cdaa"]
+[ext_resource type="Texture2D" uid="uid://dj1oqo287m0ou" path="res://assests/unlocked level.png" id="1_tbuk2"]
+[ext_resource type="FontFile" uid="uid://cx0cn6jcnfes6" path="res://assests/Font try.png" id="3_khjk2"]
+[ext_resource type="Script" uid="uid://bm4rngk5ki5ma" path="res://Scripts/level_button.gd" id="3_o10g0"]
+
+[node name="LevelSelect" type="Node2D" unique_id=2076637870]
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=428968974]
+offset_left = 168.0
+offset_top = 32.0
+offset_right = 372.0
+offset_bottom = 172.0
+scale = Vector2(4, 4)
+columns = 4
+
+[node name="TextureButton" type="TextureButton" parent="GridContainer" unique_id=1916451275]
+layout_mode = 2
+texture_normal = ExtResource("1_tbuk2")
+texture_disabled = ExtResource("1_1cdaa")
+script = ExtResource("3_o10g0")
+
+[node name="Label" type="Label" parent="GridContainer/TextureButton" unique_id=1214160227]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_khjk2")
+text = "01"
+horizontal_alignment = 1
+
+[node name="TextureButton2" type="TextureButton" parent="GridContainer" unique_id=1182937632]
+layout_mode = 2
+texture_normal = ExtResource("1_tbuk2")
+texture_disabled = ExtResource("1_1cdaa")
+script = ExtResource("3_o10g0")
+
+[node name="Label" type="Label" parent="GridContainer/TextureButton2" unique_id=1384209169]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_khjk2")
+text = "02"
+horizontal_alignment = 1
+
+[node name="TextureButton3" type="TextureButton" parent="GridContainer" unique_id=1980244636]
+layout_mode = 2
+texture_normal = ExtResource("1_tbuk2")
+texture_disabled = ExtResource("1_1cdaa")
+script = ExtResource("3_o10g0")
+
+[node name="Label" type="Label" parent="GridContainer/TextureButton3" unique_id=1657483436]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_khjk2")
+text = "03"
+horizontal_alignment = 1
+
+[node name="TextureButton4" type="TextureButton" parent="GridContainer" unique_id=257712375]
+layout_mode = 2
+texture_normal = ExtResource("1_tbuk2")
+texture_disabled = ExtResource("1_1cdaa")
+script = ExtResource("3_o10g0")
+
+[node name="Label" type="Label" parent="GridContainer/TextureButton4" unique_id=1646684047]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_khjk2")
+text = "04"
+horizontal_alignment = 1
+
+[node name="TextureButton5" type="TextureButton" parent="GridContainer" unique_id=626166402]
+layout_mode = 2
+texture_normal = ExtResource("1_tbuk2")
+texture_disabled = ExtResource("1_1cdaa")
+script = ExtResource("3_o10g0")
+
+[node name="Label" type="Label" parent="GridContainer/TextureButton5" unique_id=1695722395]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_khjk2")
+text = "05"
+horizontal_alignment = 1
+
+[node name="TextureButton6" type="TextureButton" parent="GridContainer" unique_id=905934026]
+layout_mode = 2
+texture_normal = ExtResource("1_tbuk2")
+texture_disabled = ExtResource("1_1cdaa")
+script = ExtResource("3_o10g0")
+
+[node name="Label" type="Label" parent="GridContainer/TextureButton6" unique_id=2112913166]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_khjk2")
+text = "06"
+horizontal_alignment = 1
+
+[node name="TextureButton7" type="TextureButton" parent="GridContainer" unique_id=322357427]
+layout_mode = 2
+texture_normal = ExtResource("1_tbuk2")
+texture_disabled = ExtResource("1_1cdaa")
+script = ExtResource("3_o10g0")
+
+[node name="Label" type="Label" parent="GridContainer/TextureButton7" unique_id=1441280150]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_khjk2")
+text = "07"
+horizontal_alignment = 1
+
+[node name="TextureButton8" type="TextureButton" parent="GridContainer" unique_id=902277342]
+layout_mode = 2
+texture_normal = ExtResource("1_tbuk2")
+texture_disabled = ExtResource("1_1cdaa")
+script = ExtResource("3_o10g0")
+
+[node name="Label" type="Label" parent="GridContainer/TextureButton8" unique_id=1591256155]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_khjk2")
+text = "08"
+horizontal_alignment = 1
+
+[node name="TextureButton9" type="TextureButton" parent="GridContainer" unique_id=535167661]
+layout_mode = 2
+texture_normal = ExtResource("1_tbuk2")
+texture_disabled = ExtResource("1_1cdaa")
+script = ExtResource("3_o10g0")
+
+[node name="Label" type="Label" parent="GridContainer/TextureButton9" unique_id=1864890505]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_khjk2")
+text = "09"
+horizontal_alignment = 1
+
+[node name="TextureButton10" type="TextureButton" parent="GridContainer" unique_id=856835662]
+layout_mode = 2
+texture_normal = ExtResource("1_tbuk2")
+texture_disabled = ExtResource("1_1cdaa")
+script = ExtResource("3_o10g0")
+
+[node name="Label" type="Label" parent="GridContainer/TextureButton10" unique_id=354777574]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_khjk2")
+text = "10"
+horizontal_alignment = 1
+
+[node name="TextureButton11" type="TextureButton" parent="GridContainer" unique_id=347886553]
+layout_mode = 2
+texture_normal = ExtResource("1_tbuk2")
+texture_disabled = ExtResource("1_1cdaa")
+script = ExtResource("3_o10g0")
+
+[node name="Label" type="Label" parent="GridContainer/TextureButton11" unique_id=2023771660]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_khjk2")
+text = "11"
+horizontal_alignment = 1
+
+[node name="TextureButton12" type="TextureButton" parent="GridContainer" unique_id=2044099641]
+layout_mode = 2
+texture_normal = ExtResource("1_tbuk2")
+texture_disabled = ExtResource("1_1cdaa")
+script = ExtResource("3_o10g0")
+
+[node name="Label" type="Label" parent="GridContainer/TextureButton12" unique_id=2120683521]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_khjk2")
+text = "12"
+horizontal_alignment = 1
+
+[node name="TextureButton13" type="TextureButton" parent="GridContainer" unique_id=238640886]
+layout_mode = 2
+texture_normal = ExtResource("1_tbuk2")
+texture_disabled = ExtResource("1_1cdaa")
+script = ExtResource("3_o10g0")
+
+[node name="Label" type="Label" parent="GridContainer/TextureButton13" unique_id=1882494465]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_khjk2")
+text = "13"
+horizontal_alignment = 1
+
+[node name="TextureButton14" type="TextureButton" parent="GridContainer" unique_id=632590587]
+layout_mode = 2
+texture_normal = ExtResource("1_tbuk2")
+texture_disabled = ExtResource("1_1cdaa")
+script = ExtResource("3_o10g0")
+
+[node name="Label" type="Label" parent="GridContainer/TextureButton14" unique_id=735372407]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_khjk2")
+text = "14"
+horizontal_alignment = 1
+
+[node name="TextureButton15" type="TextureButton" parent="GridContainer" unique_id=795019811]
+layout_mode = 2
+texture_normal = ExtResource("1_tbuk2")
+texture_disabled = ExtResource("1_1cdaa")
+script = ExtResource("3_o10g0")
+
+[node name="Label" type="Label" parent="GridContainer/TextureButton15" unique_id=1216708094]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_khjk2")
+text = "15"
+horizontal_alignment = 1
+
+[node name="TextureButton16" type="TextureButton" parent="GridContainer" unique_id=1395684774]
+layout_mode = 2
+texture_normal = ExtResource("1_tbuk2")
+texture_disabled = ExtResource("1_1cdaa")
+script = ExtResource("3_o10g0")
+
+[node name="Label" type="Label" parent="GridContainer/TextureButton16" unique_id=655145490]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_khjk2")
+text = "16"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="GridContainer/TextureButton" to="GridContainer/TextureButton" method="_on_pressed"]
+[connection signal="pressed" from="GridContainer/TextureButton2" to="GridContainer/TextureButton2" method="_on_pressed"]
+[connection signal="pressed" from="GridContainer/TextureButton3" to="GridContainer/TextureButton3" method="_on_pressed"]
+[connection signal="pressed" from="GridContainer/TextureButton4" to="GridContainer/TextureButton4" method="_on_pressed"]
+[connection signal="pressed" from="GridContainer/TextureButton5" to="GridContainer/TextureButton5" method="_on_pressed"]
+[connection signal="pressed" from="GridContainer/TextureButton6" to="GridContainer/TextureButton6" method="_on_pressed"]
+[connection signal="pressed" from="GridContainer/TextureButton7" to="GridContainer/TextureButton7" method="_on_pressed"]
+[connection signal="pressed" from="GridContainer/TextureButton8" to="GridContainer/TextureButton8" method="_on_pressed"]
+[connection signal="pressed" from="GridContainer/TextureButton9" to="GridContainer/TextureButton9" method="_on_pressed"]
+[connection signal="pressed" from="GridContainer/TextureButton10" to="GridContainer/TextureButton10" method="_on_pressed"]
+[connection signal="pressed" from="GridContainer/TextureButton11" to="GridContainer/TextureButton11" method="_on_pressed"]
+[connection signal="pressed" from="GridContainer/TextureButton12" to="GridContainer/TextureButton12" method="_on_pressed"]
+[connection signal="pressed" from="GridContainer/TextureButton13" to="GridContainer/TextureButton13" method="_on_pressed"]
+[connection signal="pressed" from="GridContainer/TextureButton14" to="GridContainer/TextureButton14" method="_on_pressed"]
+[connection signal="pressed" from="GridContainer/TextureButton15" to="GridContainer/TextureButton15" method="_on_pressed"]
+[connection signal="pressed" from="GridContainer/TextureButton16" to="GridContainer/TextureButton16" method="_on_pressed"]
