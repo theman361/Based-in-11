@@ -1,0 +1,52 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1797268548
+gdre_export.log::TextFile::-1::1797268272::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D::524382227991475880::1797268272::1797268272::1::::<><><>0<>0<>43e150d61a06bd51b2d296c5f1a5cdd6<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://addons/::1797268271
+::res://addons/godot_super-wakatime/::1797268272
+api_key_prompt.tscn::PackedScene::3919262858641749045::1797268272::0::1::::<><><>0<>0<><>::
+counter.tscn::PackedScene::6849360014225833986::1797268272::0::1::::<><><>0<>0<><>::
+godot_super-wakatime.gd::GDScript::6277149880384411866::1797268272::0::1::::<>EditorPlugin<><>0<>1<><>::
+plugin.cfg::TextFile::-1::1797268271::0::1::::<><><>0<>0<><>::
+utils.gd::GDScript::5251015809120159908::1797268272::0::1::::<>RefCounted<><>0<>0<><>::
+::res://assests/::1797268272
+back button.png::CompressedTexture2D::7563997135214733560::1797268272::1797268272::1::::<><><>0<>0<>0bdff456d5d9f9689bd4a414bb99402e<>res://.godot/imported/back button.png-beadde16d690cfb7aa734966d6d37630.ctex::
+Font try.png::FontFile::6438940506454277131::1797268272::1797268272::1::::<><><>0<>0<>8b40198b8124efbe750515f7018c3cec<>res://.godot/imported/Font try.png-3ac01e9c3b39e17437aa4a55879415fe.fontdata::
+Font try_num.png::FontFile::2548560025267880510::1797268272::1797268272::1::::<><><>0<>0<>54ab7d488ee51e094b5d25fb1faba8fe<>res://.godot/imported/Font try_num.png-a1179729b7b4a19755fd1bd761a481cc.fontdata::
+locked level.png::CompressedTexture2D::3713846031565852009::1797268272::1797268272::1::::<><><>0<>0<>3e9535bb69aeea8f48a568e082d79f16<>res://.godot/imported/locked level.png-bcc2e8dfa5f5b6ca3270df72cefe210c.ctex::
+unlocked level.png::CompressedTexture2D::7845514854607611668::1797268272::1797268272::1::::<><><>0<>0<>a5224e3f6fc63cf5b3eaf9f7508350bb<>res://.godot/imported/unlocked level.png-1923d80a3318fc2f171af588d93cc1af.ctex::
+::res://build/::1797268272
+::res://build/web/::1797268272
+cranked to 11.apple-touch-icon.png::CompressedTexture2D::6817932499344228298::1797268272::1797268272::1::::<><><>0<>0<>0dde1b8e8eb3003b0851e285c595e4c4<>res://.godot/imported/cranked to 11.apple-touch-icon.png-657a3145c911cf206976c9c75a374efc.ctex::
+cranked to 11.icon.png::CompressedTexture2D::5127388528490490611::1797268272::1797268272::1::::<><><>0<>0<>3435bf92af7ba9f5d8558027bb86d439<>res://.godot/imported/cranked to 11.icon.png-a804efd8c47b272bd699a319792b662c.ctex::
+cranked to 11.png::CompressedTexture2D::152579957533473520::1797268272::1797268272::1::::<><><>0<>0<>a7bd05db4f9765001ea393bcfc283146<>res://.godot/imported/cranked to 11.png-62ae7897e05c9fc82ca67f69110c7a6b.ctex::
+::res://scenes/::1797268272
+back_button.gd::GDScript::409719536544346961::1797268272::0::1::::<>TextureButton<><>0<>0<><>::
+back_button.tscn::PackedScene::5476281434247825961::1797268272::0::1::::<><><>0<>0<><>::uid://df1b6sopfdaui::::res://assests/back button.png<>uid://f3qayfxucb74::::res://scenes/back_button.gd
+level select.tscn::PackedScene::3694514243576257118::1797268272::0::1::::<><><>0<>0<><>::uid://dj1oqo287m0ou::::res://assests/unlocked level.png<>uid://bs6arb1shmcy8::::res://assests/locked level.png<>uid://bm4rngk5ki5ma::::res://Scripts/level_button.gd<>uid://cx0cn6jcnfes6::::res://assests/Font try.png
+template.tscn::PackedScene::7097910544906497164::1797268272::0::1::::<><><>0<>0<><>::uid://cx0cn6jcnfes6::::res://assests/Font try.png<>uid://drwygms8547uw::::res://Scripts/result.gd<>uid://c15di12g12vcr::::res://Scripts/basic.gd<>uid://cpgv7116p41vy::::res://Scripts/result last.gd<>uid://b2w16gp82mimp::::res://Scripts/base.gd<>uid://cka0s4yyvwks4::::res://scenes/back_button.tscn
+YOU WON.tscn::PackedScene::1728196888589013684::1797268272::0::1::::<><><>0<>0<><>::
+::res://scenes/levels/::1797268272
+01.tscn::PackedScene::1817974504974837333::1797268272::0::1::::<><><>0<>0<><>::uid://cx0cn6jcnfes6::::res://assests/Font try.png<>uid://drwygms8547uw::::res://Scripts/result.gd<>uid://c15di12g12vcr::::res://Scripts/basic.gd<>uid://cpgv7116p41vy::::res://Scripts/result last.gd<>uid://b2w16gp82mimp::::res://Scripts/base.gd<>uid://cka0s4yyvwks4::::res://scenes/back_button.tscn
+02.tscn::PackedScene::1546495577094143283::1797268272::0::1::::<><><>0<>0<><>::uid://cx0cn6jcnfes6::::res://assests/Font try.png<>uid://drwygms8547uw::::res://Scripts/result.gd<>uid://c15di12g12vcr::::res://Scripts/basic.gd<>uid://cpgv7116p41vy::::res://Scripts/result last.gd<>uid://b2w16gp82mimp::::res://Scripts/base.gd<>uid://cka0s4yyvwks4::::res://scenes/back_button.tscn
+03.tscn::PackedScene::8611017664813014422::1797268272::0::1::::<><><>0<>0<><>::uid://cx0cn6jcnfes6::::res://assests/Font try.png<>uid://drwygms8547uw::::res://Scripts/result.gd<>uid://c15di12g12vcr::::res://Scripts/basic.gd<>uid://cpgv7116p41vy::::res://Scripts/result last.gd<>uid://b2w16gp82mimp::::res://Scripts/base.gd<>uid://cka0s4yyvwks4::::res://scenes/back_button.tscn
+04.tscn::PackedScene::673727464516143359::1797268272::0::1::::<><><>0<>0<><>::uid://cx0cn6jcnfes6::::res://assests/Font try.png<>uid://drwygms8547uw::::res://Scripts/result.gd<>uid://c15di12g12vcr::::res://Scripts/basic.gd<>uid://cpgv7116p41vy::::res://Scripts/result last.gd<>uid://b2w16gp82mimp::::res://Scripts/base.gd<>uid://cka0s4yyvwks4::::res://scenes/back_button.tscn
+05.tscn::PackedScene::5488296863412344372::1797268272::0::1::::<><><>0<>0<><>::uid://cx0cn6jcnfes6::::res://assests/Font try.png<>uid://drwygms8547uw::::res://Scripts/result.gd<>uid://c15di12g12vcr::::res://Scripts/basic.gd<>uid://cpgv7116p41vy::::res://Scripts/result last.gd<>uid://b2w16gp82mimp::::res://Scripts/base.gd<>uid://cka0s4yyvwks4::::res://scenes/back_button.tscn
+06.tscn::PackedScene::3541167396931164437::1797268272::0::1::::<><><>0<>0<><>::uid://cx0cn6jcnfes6::::res://assests/Font try.png<>uid://drwygms8547uw::::res://Scripts/result.gd<>uid://c15di12g12vcr::::res://Scripts/basic.gd<>uid://cpgv7116p41vy::::res://Scripts/result last.gd<>uid://b2w16gp82mimp::::res://Scripts/base.gd<>uid://cka0s4yyvwks4::::res://scenes/back_button.tscn
+07.tscn::PackedScene::5853226950203033692::1797268272::0::1::::<><><>0<>0<><>::uid://cx0cn6jcnfes6::::res://assests/Font try.png<>uid://drwygms8547uw::::res://Scripts/result.gd<>uid://c15di12g12vcr::::res://Scripts/basic.gd<>uid://cpgv7116p41vy::::res://Scripts/result last.gd<>uid://b2w16gp82mimp::::res://Scripts/base.gd<>uid://cka0s4yyvwks4::::res://scenes/back_button.tscn
+08.tscn::PackedScene::4531095247812373076::1797268272::0::1::::<><><>0<>0<><>::uid://cx0cn6jcnfes6::::res://assests/Font try.png<>uid://drwygms8547uw::::res://Scripts/result.gd<>uid://c15di12g12vcr::::res://Scripts/basic.gd<>uid://cpgv7116p41vy::::res://Scripts/result last.gd<>uid://b2w16gp82mimp::::res://Scripts/base.gd<>uid://cka0s4yyvwks4::::res://scenes/back_button.tscn
+09.tscn::PackedScene::8613860051311862766::1797268272::0::1::::<><><>0<>0<><>::uid://cx0cn6jcnfes6::::res://assests/Font try.png<>uid://drwygms8547uw::::res://Scripts/result.gd<>uid://c15di12g12vcr::::res://Scripts/basic.gd<>uid://cpgv7116p41vy::::res://Scripts/result last.gd<>uid://b2w16gp82mimp::::res://Scripts/base.gd<>uid://cka0s4yyvwks4::::res://scenes/back_button.tscn
+10.tscn::PackedScene::1870610460598649229::1797268272::0::1::::<><><>0<>0<><>::uid://cx0cn6jcnfes6::::res://assests/Font try.png<>uid://drwygms8547uw::::res://Scripts/result.gd<>uid://c15di12g12vcr::::res://Scripts/basic.gd<>uid://cpgv7116p41vy::::res://Scripts/result last.gd<>uid://b2w16gp82mimp::::res://Scripts/base.gd<>uid://cka0s4yyvwks4::::res://scenes/back_button.tscn
+11.tscn::PackedScene::2760364042474579412::1797268272::0::1::::<><><>0<>0<><>::uid://cx0cn6jcnfes6::::res://assests/Font try.png<>uid://drwygms8547uw::::res://Scripts/result.gd<>uid://c15di12g12vcr::::res://Scripts/basic.gd<>uid://cpgv7116p41vy::::res://Scripts/result last.gd<>uid://b2w16gp82mimp::::res://Scripts/base.gd<>uid://cka0s4yyvwks4::::res://scenes/back_button.tscn
+12.tscn::PackedScene::2775567575390262961::1797268272::0::1::::<><><>0<>0<><>::uid://cx0cn6jcnfes6::::res://assests/Font try.png<>uid://drwygms8547uw::::res://Scripts/result.gd<>uid://c15di12g12vcr::::res://Scripts/basic.gd<>uid://cpgv7116p41vy::::res://Scripts/result last.gd<>uid://b2w16gp82mimp::::res://Scripts/base.gd<>uid://cka0s4yyvwks4::::res://scenes/back_button.tscn
+13.tscn::PackedScene::8045802927688416592::1797268272::0::1::::<><><>0<>0<><>::uid://cx0cn6jcnfes6::::res://assests/Font try.png<>uid://drwygms8547uw::::res://Scripts/result.gd<>uid://c15di12g12vcr::::res://Scripts/basic.gd<>uid://cpgv7116p41vy::::res://Scripts/result last.gd<>uid://b2w16gp82mimp::::res://Scripts/base.gd<>uid://cka0s4yyvwks4::::res://scenes/back_button.tscn
+14.tscn::PackedScene::6951430949468508099::1797268272::0::1::::<><><>0<>0<><>::uid://cx0cn6jcnfes6::::res://assests/Font try.png<>uid://drwygms8547uw::::res://Scripts/result.gd<>uid://c15di12g12vcr::::res://Scripts/basic.gd<>uid://cpgv7116p41vy::::res://Scripts/result last.gd<>uid://b2w16gp82mimp::::res://Scripts/base.gd<>uid://cka0s4yyvwks4::::res://scenes/back_button.tscn
+15.tscn::PackedScene::4023167292969473953::1797268272::0::1::::<><><>0<>0<><>::uid://cx0cn6jcnfes6::::res://assests/Font try.png<>uid://drwygms8547uw::::res://Scripts/result.gd<>uid://c15di12g12vcr::::res://Scripts/basic.gd<>uid://cpgv7116p41vy::::res://Scripts/result last.gd<>uid://b2w16gp82mimp::::res://Scripts/base.gd<>uid://cka0s4yyvwks4::::res://scenes/back_button.tscn
+16.tscn::PackedScene::2555431199859696503::1797268272::0::1::::<><><>0<>0<><>::uid://cx0cn6jcnfes6::::res://assests/Font try.png<>uid://drwygms8547uw::::res://Scripts/result.gd<>uid://c15di12g12vcr::::res://Scripts/basic.gd<>uid://cpgv7116p41vy::::res://Scripts/result last.gd<>uid://b2w16gp82mimp::::res://Scripts/base.gd<>uid://cka0s4yyvwks4::::res://scenes/back_button.tscn
+::res://Scripts/::1797268272
+base.gd::GDScript::4328570113780368823::1797268272::0::1::::<>LineEdit<><>0<>0<><>::
+basic.gd::GDScript::6659880479551641761::1797268272::0::1::::<>LineEdit<><>0<>0<><>::
+level_button.gd::GDScript::3289609498379937328::1797268272::0::1::::<>TextureButton<><>0<>0<><>::
+result last.gd::GDScript::5839393897935831298::1797268272::0::1::::<>LineEdit<><>0<>0<><>::
+result.gd::GDScript::8399357285732311078::1797268272::0::1::::<>LineEdit<><>0<>0<><>::
+Shared_funcs.gd::GDScript::8061914059172191081::1797268272::0::1::::shared<>Resource<><>0<>0<><>::

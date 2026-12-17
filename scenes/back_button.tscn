@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cka0s4yyvwks4"]
+
+[ext_resource type="Texture2D" uid="uid://df1b6sopfdaui" path="res://assests/back button.png" id="1"]
+[ext_resource type="Script" uid="uid://f3qayfxucb74" path="res://scenes/back_button.gd" id="2"]
+
+[node name="Back_button" type="TextureButton" unique_id=1013951266]
+scale = Vector2(3, 3)
+texture_normal = ExtResource("1")
+script = ExtResource("2")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

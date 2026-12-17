@@ -1,10 +1,11 @@
 [gd_scene format=3 uid="uid://bfle17d3wv2a7"]
 
-[ext_resource type="FontFile" uid="uid://cx0cn6jcnfes6" path="res://assests/Font try.png" id="1_wufn4"]
-[ext_resource type="Script" uid="uid://drwygms8547uw" path="res://Scripts/result.gd" id="2_estlf"]
-[ext_resource type="Script" uid="uid://c15di12g12vcr" path="res://Scripts/basic.gd" id="3_wtq2j"]
-[ext_resource type="Script" uid="uid://cpgv7116p41vy" path="res://Scripts/result last.gd" id="4_ysmvg"]
-[ext_resource type="Script" uid="uid://b2w16gp82mimp" path="res://Scripts/base.gd" id="5_6drt8"]
+[ext_resource type="FontFile" uid="uid://cx0cn6jcnfes6" path="res://assests/Font try.png" id="1"]
+[ext_resource type="Script" uid="uid://drwygms8547uw" path="res://Scripts/result.gd" id="2"]
+[ext_resource type="Script" uid="uid://c15di12g12vcr" path="res://Scripts/basic.gd" id="3"]
+[ext_resource type="Script" uid="uid://cpgv7116p41vy" path="res://Scripts/result last.gd" id="4"]
+[ext_resource type="Script" uid="uid://b2w16gp82mimp" path="res://Scripts/base.gd" id="5"]
+[ext_resource type="PackedScene" uid="uid://cka0s4yyvwks4" path="res://scenes/back_button.tscn" id="6"]
 
 [node name="11" type="Node2D" unique_id=965026826]
 
@@ -16,11 +17,11 @@ offset_left = 645.0
 offset_right = 901.0
 offset_bottom = 100.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_wufn4")
+theme_override_fonts/font = ExtResource("1")
 theme_override_font_sizes/font_size = 60
 editable = false
 expand_to_text_length = true
-script = ExtResource("2_estlf")
+script = ExtResource("2")
 base_edit = NodePath("../../Base_edit")
 input_1 = NodePath("../LineEdit")
 input_2 = NodePath("../LineEdit2")
@@ -34,7 +35,7 @@ offset_top = 20.0
 offset_right = 648.0
 offset_bottom = 84.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_wufn4")
+theme_override_fonts/font = ExtResource("1")
 theme_override_font_sizes/font_size = 64
 text = "="
 vertical_alignment = 1
@@ -45,10 +46,11 @@ offset_left = 328.0
 offset_right = 584.0
 offset_bottom = 100.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_wufn4")
+theme_override_fonts/font = ExtResource("1")
 theme_override_font_sizes/font_size = 60
+text = " "
 expand_to_text_length = true
-script = ExtResource("3_wtq2j")
+script = ExtResource("3")
 base_edit = NodePath("../../Base_edit")
 result = NodePath("../result")
 metadata/_edit_use_anchors_ = true
@@ -60,7 +62,7 @@ offset_right = 328.0
 offset_bottom = 90.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
 theme_override_constants/minimum_character_width = 1
-theme_override_fonts/font = ExtResource("1_wufn4")
+theme_override_fonts/font = ExtResource("1")
 theme_override_font_sizes/font_size = 64
 text = "|"
 alignment = 3
@@ -74,10 +76,12 @@ offset_left = -1.0
 offset_right = 255.0
 offset_bottom = 100.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_wufn4")
+theme_override_fonts/font = ExtResource("1")
 theme_override_font_sizes/font_size = 60
+text = "0"
+editable = false
 expand_to_text_length = true
-script = ExtResource("3_wtq2j")
+script = ExtResource("3")
 base_edit = NodePath("../../Base_edit")
 result = NodePath("../result")
 metadata/_edit_use_anchors_ = true
@@ -89,7 +93,7 @@ offset_right = 884.0
 offset_bottom = 300.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
 theme_override_constants/minimum_character_width = 1
-theme_override_fonts/font = ExtResource("1_wufn4")
+theme_override_fonts/font = ExtResource("1")
 theme_override_font_sizes/font_size = 64
 text = "-"
 alignment = 3
@@ -106,11 +110,11 @@ offset_left = 644.0
 offset_right = 900.0
 offset_bottom = 100.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_wufn4")
+theme_override_fonts/font = ExtResource("1")
 theme_override_font_sizes/font_size = 60
 editable = false
 expand_to_text_length = true
-script = ExtResource("2_estlf")
+script = ExtResource("2")
 base_edit = NodePath("../../Base_edit")
 input_1 = NodePath("../LineEdit")
 input_2 = NodePath("../LineEdit2")
@@ -124,7 +128,7 @@ offset_top = 20.0
 offset_right = 648.0
 offset_bottom = 84.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_wufn4")
+theme_override_fonts/font = ExtResource("1")
 theme_override_font_sizes/font_size = 64
 text = "="
 vertical_alignment = 1
@@ -135,10 +139,11 @@ offset_left = 328.0
 offset_right = 584.0
 offset_bottom = 100.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_wufn4")
+theme_override_fonts/font = ExtResource("1")
 theme_override_font_sizes/font_size = 60
+text = " "
 expand_to_text_length = true
-script = ExtResource("3_wtq2j")
+script = ExtResource("3")
 base_edit = NodePath("../../Base_edit")
 result = NodePath("../result")
 metadata/_edit_use_anchors_ = true
@@ -150,7 +155,7 @@ offset_right = 328.0
 offset_bottom = 90.0
 theme_override_colors/font_color = Color(0.88, 0, 0, 1)
 theme_override_constants/minimum_character_width = 1
-theme_override_fonts/font = ExtResource("1_wufn4")
+theme_override_fonts/font = ExtResource("1")
 theme_override_font_sizes/font_size = 64
 text = "-"
 alignment = 3
@@ -164,10 +169,12 @@ offset_left = -1.0
 offset_right = 255.0
 offset_bottom = 100.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_wufn4")
+theme_override_fonts/font = ExtResource("1")
 theme_override_font_sizes/font_size = 60
+text = "0"
+editable = false
 expand_to_text_length = true
-script = ExtResource("3_wtq2j")
+script = ExtResource("3")
 base_edit = NodePath("../../Base_edit")
 result = NodePath("../result")
 metadata/_edit_use_anchors_ = true
@@ -178,7 +185,7 @@ offset_top = 400.0
 offset_right = 884.0
 offset_bottom = 464.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_wufn4")
+theme_override_fonts/font = ExtResource("1")
 theme_override_font_sizes/font_size = 64
 text = "="
 vertical_alignment = 1
@@ -190,11 +197,11 @@ offset_top = 464.0
 offset_right = 980.0
 offset_bottom = 564.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_fonts/font = ExtResource("1_wufn4")
+theme_override_fonts/font = ExtResource("1")
 theme_override_font_sizes/font_size = 60
 editable = false
 expand_to_text_length = true
-script = ExtResource("4_ysmvg")
+script = ExtResource("4")
 base_edit = NodePath("../Base_edit")
 input_1 = NodePath("../row1/result")
 input_2 = NodePath("../row2/result")
@@ -208,12 +215,12 @@ offset_right = 388.0
 offset_bottom = 536.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
 theme_override_constants/minimum_character_width = 2
-theme_override_fonts/font = ExtResource("1_wufn4")
+theme_override_fonts/font = ExtResource("1")
 theme_override_font_sizes/font_size = 60
 text = "8"
 max_length = 2
 expand_to_text_length = true
-script = ExtResource("5_6drt8")
+script = ExtResource("5")
 metadata/_edit_use_anchors_ = true
 
 [node name="nums_left" type="Label" parent="Base_edit" unique_id=1017163608]
@@ -248,6 +255,13 @@ theme_override_font_sizes/font_size = 60
 text = "base:"
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
+
+[node name="Back_button" parent="." unique_id=1013951266 instance=ExtResource("6")]
+offset_left = 40.0
+offset_top = 16.0
+offset_right = 88.0
+offset_bottom = 48.0
+scale = Vector2(2.5, 2.5)
 
 [connection signal="text_changed" from="row1/result" to="result" method="_on_result_text_changed"]
 [connection signal="text_submitted" from="row1/Opp" to="row1/LineEdit" method="_on_text_submitted"]

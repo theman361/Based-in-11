@@ -1,0 +1,25 @@
+[remap]
+
+importer="font_data_image"
+type="FontFile"
+uid="uid://bcksn8oo0gafu"
+path="res://.godot/imported/Font try_num.png-a1179729b7b4a19755fd1bd761a481cc.fontdata"
+
+[deps]
+
+source_file="res://assests/Font try_num.png"
+dest_files=["res://.godot/imported/Font try_num.png-a1179729b7b4a19755fd1bd761a481cc.fontdata"]
+
+[params]
+
+character_ranges=PackedStringArray("48", "49", "50", "51", "52", "53", "54", "55", "56", "57", "47", "42", "45", "43", "124", "61")
+kerning_pairs=PackedStringArray()
+columns=0
+rows=1
+image_margin=Rect2i(2, 0, 270, 0)
+character_margin=Rect2i(16, 0, 16, 0)
+ascent=8
+descent=8
+fallbacks=[]
+compress=true
+scaling_mode=1
